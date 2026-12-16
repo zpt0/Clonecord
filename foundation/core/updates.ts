@@ -1,4 +1,4 @@
-/** Shared, UI-independent release checking for the zpt0 Vencord plugins. */
+/** Shared, UI-independent release checking for the x0cc7 Vencord plugins. */
 
 export type UpdateStatus = "idle" | "checking" | "available" | "current" | "failed" | "disabled";
 

@@ -55,7 +55,7 @@ describe("Clonecord shared foundation features", () => {
             String(element.props.href)
         );
 
-        expect(links).toContain("https://github.com/zpt0/Clonecord/releases/latest");
-        expect(links).toContain("https://github.com/zpt0/Clonecord/blob/main/CHANGELOG.md");
+        expect(links).toContain("https://github.com/x0cc7/Clonecord/releases/latest");
+        expect(links).toContain("https://github.com/x0cc7/Clonecord/blob/main/CHANGELOG.md");
     });
 });

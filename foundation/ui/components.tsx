@@ -514,7 +514,7 @@ export interface FoundationUpdatePanelProps {
     readonly targets: readonly UpdateTarget[];
 }
 
-/** Shared release check and changelog links for every zpt0 plugin. */
+/** Shared release check and changelog links for every x0cc7 plugin. */
 export function FoundationUpdatePanel({ targets }: FoundationUpdatePanelProps) {
     const [results, setResults] = React.useState(getUpdateResults());
 

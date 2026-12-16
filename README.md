@@ -7,13 +7,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/zpt0/Clonecord/actions/workflows/ci.yml">
-    <img src="https://img.shields.io/github/actions/workflow/status/zpt0/Clonecord/ci.yml?branch=main&style=flat-square&logo=github&label=CI" alt="CI"/>
+  <a href="https://github.com/x0cc7/Clonecord/actions/workflows/ci.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/x0cc7/Clonecord/ci.yml?branch=main&style=flat-square&logo=github&label=CI" alt="CI"/>
   </a>
-  <a href="https://github.com/zpt0/Clonecord/releases">
-    <img src="https://img.shields.io/github/v/release/zpt0/Clonecord?style=flat-square&logo=github" alt="Release"/>
+  <a href="https://github.com/x0cc7/Clonecord/releases">
+    <img src="https://img.shields.io/github/v/release/x0cc7/Clonecord?style=flat-square&logo=github" alt="Release"/>
   </a>
-  <a href="https://github.com/zpt0/Clonecord/blob/main/LICENSE">
+  <a href="https://github.com/x0cc7/Clonecord/blob/main/LICENSE">
     <img src="https://img.shields.io/badge/License-AGPL--3.0-blue?style=flat-square" alt="License: AGPL-3.0"/>
   </a>
   <a href="https://discord.gg/z6EAqeK48p">
@@ -29,7 +29,7 @@
 > arrives as `___hidden___`). No client patch can bring them back — Clonecord skips them and reports
 > how many were left out. Grant the cloning account the missing roles on the source server.
 >
-> Please don't open issues for this; see the [issue chooser](https://github.com/zpt0/Clonecord/issues/new/choose).
+> Please don't open issues for this; see the [issue chooser](https://github.com/x0cc7/Clonecord/issues/new/choose).
 
 ---
 
@@ -82,7 +82,7 @@
 
 ```bash
 cd path/to/Vencord/src/userplugins
-git clone https://github.com/zpt0/Clonecord.git
+git clone https://github.com/x0cc7/Clonecord.git
 ```
 
 </td></tr></table>
@@ -98,23 +98,23 @@ git clone https://github.com/zpt0/Clonecord.git
 <p align="center">See <a href="CONTRIBUTING.md">CONTRIBUTING.md</a> for setup instructions and guidelines.</p>
 
 <p align="center">
-  <a href="https://github.com/zpt0/Clonecord/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=zpt0/Clonecord" alt="Contributors"/>
+  <a href="https://github.com/x0cc7/Clonecord/graphs/contributors">
+    <img src="https://contrib.rocks/image?repo=x0cc7/Clonecord" alt="Contributors"/>
   </a>
 </p>
 
 <h2 align="center">Support</h2>
 
 <p align="center">
-  <a href="https://github.com/zpt0/Clonecord/issues/new?template=bug_report.yml">Report a Bug</a> ·
-  <a href="https://github.com/zpt0/Clonecord/issues/new?template=feature_request.yml">Request a Feature</a> ·
+  <a href="https://github.com/x0cc7/Clonecord/issues/new?template=bug_report.yml">Report a Bug</a> ·
+  <a href="https://github.com/x0cc7/Clonecord/issues/new?template=feature_request.yml">Request a Feature</a> ·
   <a href="https://discord.gg/z6EAqeK48p">Discord Server</a>
 </p>
 
 ---
 
 <p align="center">
-  <sub>Made with ❤️ by <a href="https://github.com/zpt0">zpt0</a></sub>
+  <sub>Made with ❤️ by <a href="https://github.com/x0cc7">x0cc7</a></sub>
 </p>
 
 <p align="center">

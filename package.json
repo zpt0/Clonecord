@@ -2,11 +2,11 @@
     "name": "clonecord",
     "version": "0.1.1",
     "description": "A Vencord plugin that allows you to clone Discord servers",
-    "author": "zpt0.dev",
+    "author": "x0cc7",
     "license": "AGPL-3.0-only",
     "repository": {
         "type": "git",
-        "url": "https://github.com/zpt0/Clonecord.git"
+        "url": "https://github.com/x0cc7/Clonecord.git"
     },
     "keywords": [
         "vencord",

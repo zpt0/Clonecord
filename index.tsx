@@ -74,7 +74,7 @@ const guildContextMenuPatch: NavContextMenuPatchCallback = (
 export default definePlugin({
     name: "Clonecord",
     description: "Clone servers with channels, roles, permissions, and community features",
-    authors: [{ name: "zpt0.dev", id: 299670891875270656n }],
+    authors: [{ name: "x0cc7", id: 299670891875270656n }],
     tags: ["Utility", "Customisation"],
     settings,
     settingsAboutComponent: () => <ClonecordUnifiedSettings />,

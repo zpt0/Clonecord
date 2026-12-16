@@ -2,7 +2,7 @@
 // HSV color picker used by the toast customization settings
 // (components/ToastSettings.tsx).
 //
-// Adapted from Questcord (https://github.com/zpt0/questcord) by zpt0,
+// Adapted from Questcord (https://github.com/x0cc7/questcord) by x0cc7,
 // licensed AGPL-3.0 — Clonecord shares the same author. The R/G/B number
 // inputs of the original are intentionally omitted: colors are picked
 // visually (saturation/value panel + hue slider) or via the hex field.

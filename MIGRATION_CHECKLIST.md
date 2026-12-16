@@ -38,7 +38,7 @@ No standalone Phase 1 analysis file was present in `Vencord-Plugin-Foundation`. 
 
 - Name: `Clonecord`
 - Description: `Clone servers with channels, roles, permissions, and community features`
-- Authors: `zpt0.dev`, id `299670891875270656n`
+- Authors: `x0cc7`, id `299670891875270656n`
 - Tags: `["Utility", "Customisation"]`
 - Plugin version constant: `0.1.1`
 - Update URLs/repo/support invite constants unchanged.

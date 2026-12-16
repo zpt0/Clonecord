@@ -54,7 +54,7 @@ const UPDATE_TARGETS: readonly UpdateTarget[] = [
         version: PLUGIN_VERSION,
         checkUrl: UPDATE_CHECK_URL,
         releasesUrl: GITHUB_RELEASE_URL,
-        changelogUrl: "https://github.com/zpt0/Clonecord/blob/main/CHANGELOG.md",
+        changelogUrl: "https://github.com/x0cc7/Clonecord/blob/main/CHANGELOG.md",
     },
 ];
 
@@ -76,8 +76,8 @@ export const config: UnifiedSettingsConfig = {
     pluginName: "Clonecord",
     version: PLUGIN_VERSION,
     tagline: "Clone servers with channels, roles, permissions and community features.",
-    license: "AGPL-3.0-only · zpt0.dev",
-    sourceUrl: "https://github.com/zpt0/Clonecord",
+    license: "AGPL-3.0-only · x0cc7",
+    sourceUrl: "https://github.com/x0cc7/Clonecord",
     updates: UPDATE_TARGETS,
     settings,
     definition: definition.definition,

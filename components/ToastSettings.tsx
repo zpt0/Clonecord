@@ -6,8 +6,8 @@
 // All toast* options stay hidden: they are edited through the ColorPicker,
 // sliders and selects inside this component.
 //
-// UI pattern adapted from Questcord (https://github.com/zpt0/questcord) by
-// zpt0, licensed AGPL-3.0 — Clonecord shares the same author.
+// UI pattern adapted from Questcord (https://github.com/x0cc7/questcord) by
+// x0cc7, licensed AGPL-3.0 — Clonecord shares the same author.
 // ---------------------------------------------------------------------------
 
 import "./toastSettings.css";

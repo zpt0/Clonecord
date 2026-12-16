@@ -23,7 +23,7 @@ updates:
               patterns:
                   - "*"
       assignees:
-          - "zpt0"
+          - "x0cc7"
       ignore:
           # typescript-eslint's peer range is `typescript >=4.8.4 <6.1.0`, so a
           # TypeScript 7 major bump would only produce a red CI run.
@@ -46,4 +46,4 @@ updates:
               patterns:
                   - "*"
       assignees:
-          - "zpt0"
+          - "x0cc7"

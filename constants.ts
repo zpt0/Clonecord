@@ -1,6 +1,6 @@
 export const PLUGIN_VERSION = "0.1.1";
-export const GITHUB_REPO = "zpt0/Clonecord";
-export const PLUGIN_AUTHOR = { name: "zpt0.dev", id: 299670891875270656n } as const;
+export const GITHUB_REPO = "x0cc7/Clonecord";
+export const PLUGIN_AUTHOR = { name: "x0cc7", id: 299670891875270656n } as const;
 export const UPDATE_CHECK_URL = GITHUB_REPO
     ? `https://api.github.com/repos/${GITHUB_REPO}/releases/latest`
     : "";
